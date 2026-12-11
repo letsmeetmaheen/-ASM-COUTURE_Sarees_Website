@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice"><defs>
+    <linearGradient id="s2928bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FAF6EF"/><stop offset="1" stop-color="#E9DFD0"/></linearGradient>
+    <radialGradient id="s2928glow" cx=".5" cy=".25" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <pattern id="s2928m" width="10" height="10" patternUnits="userSpaceOnUse">
+        <rect width="40" height="40" fill="#EFC9B0"/>
+        <rect width="10" height="0.5" fill="#f5dccc" opacity=".5"/></pattern>
+    <pattern id="s2928mz" width="32" height="32" patternUnits="userSpaceOnUse">
+        <rect width="128" height="128" fill="#EFC9B0"/>
+        <rect width="32" height="1.6" fill="#f5dccc" opacity=".5"/></pattern>
+    <pattern id="s2928pd" width="28" height="28" patternUnits="userSpaceOnUse">
+        <rect width="28" height="28" fill="#e8bea9"/>
+        <g fill="#B76E79"><path d="M14 6.16 L17.36 14 L14 21.84 L10.64 14Z"/>
+        <circle cx="0" cy="0" r="1.68"/><circle cx="28" cy="0" r="1.68"/><circle cx="0" cy="28" r="1.68"/><circle cx="28" cy="28" r="1.68"/></g>
+        <circle cx="14" cy="14" r="1.4000000000000001" fill="#e8bea9"/></pattern>
+    <pattern id="s2928b" width="60" height="60" patternUnits="userSpaceOnUse">
+    <rect width="60" height="60" fill="#a4646c"/>
+    <rect y="4.8" width="60" height="3" fill="#ae6973"/><rect y="52.2" width="60" height="3" fill="#ae6973"/>
+    <g fill="#ae6973"><circle cx="30" cy="30" r="9.6"/><ellipse cx="30" cy="16.8" rx="4.2" ry="7.199999999999999" transform="rotate(0 30 30)"/><ellipse cx="30" cy="16.8" rx="4.2" ry="7.199999999999999" transform="rotate(72 30 30)"/><ellipse cx="30" cy="16.8" rx="4.2" ry="7.199999999999999" transform="rotate(144 30 30)"/><ellipse cx="30" cy="16.8" rx="4.2" ry="7.199999999999999" transform="rotate(216 30 30)"/><ellipse cx="30" cy="16.8" rx="4.2" ry="7.199999999999999" transform="rotate(288 30 30)"/></g></pattern>
+    <pattern id="s2928bz" width="220" height="220" patternUnits="userSpaceOnUse">
+    <rect width="220" height="220" fill="#a4646c"/>
+    <rect y="17.6" width="220" height="11" fill="#ae6973"/><rect y="191.4" width="220" height="11" fill="#ae6973"/>
+    <g fill="#ae6973"><circle cx="110" cy="110" r="35.2"/><ellipse cx="110" cy="61.6" rx="15.400000000000002" ry="26.4" transform="rotate(0 110 110)"/><ellipse cx="110" cy="61.6" rx="15.400000000000002" ry="26.4" transform="rotate(72 110 110)"/><ellipse cx="110" cy="61.6" rx="15.400000000000002" ry="26.4" transform="rotate(144 110 110)"/><ellipse cx="110" cy="61.6" rx="15.400000000000002" ry="26.4" transform="rotate(216 110 110)"/><ellipse cx="110" cy="61.6" rx="15.400000000000002" ry="26.4" transform="rotate(288 110 110)"/></g></pattern>
+    <linearGradient id="s2928f" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#fff" stop-opacity="0.16"/><stop offset="9.090909090909092%" stop-color="#000" stop-opacity="0.22"/><stop offset="18.181818181818183%" stop-color="#fff" stop-opacity="0.16"/><stop offset="27.27272727272727%" stop-color="#000" stop-opacity="0.22"/><stop offset="36.36363636363637%" stop-color="#fff" stop-opacity="0.16"/><stop offset="45.45454545454545%" stop-color="#000" stop-opacity="0.22"/><stop offset="54.54545454545454%" stop-color="#fff" stop-opacity="0.16"/><stop offset="63.63636363636363%" stop-color="#000" stop-opacity="0.22"/><stop offset="72.72727272727273%" stop-color="#fff" stop-opacity="0.16"/><stop offset="81.81818181818183%" stop-color="#000" stop-opacity="0.22"/><stop offset="90.9090909090909%" stop-color="#fff" stop-opacity="0.16"/><stop offset="100%" stop-color="#000" stop-opacity="0.22"/></linearGradient>
+    <linearGradient id="s2928fv" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fff" stop-opacity="0.16"/><stop offset="14.285714285714285%" stop-color="#000" stop-opacity="0.22"/><stop offset="28.57142857142857%" stop-color="#fff" stop-opacity="0.16"/><stop offset="42.857142857142854%" stop-color="#000" stop-opacity="0.22"/><stop offset="57.14285714285714%" stop-color="#fff" stop-opacity="0.16"/><stop offset="71.42857142857143%" stop-color="#000" stop-opacity="0.22"/><stop offset="85.71428571428571%" stop-color="#fff" stop-opacity="0.16"/><stop offset="100%" stop-color="#000" stop-opacity="0.22"/></linearGradient>
+    <pattern id="s2928ps" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="#e7bba8"/><rect width="60" height="10" fill="#B76E79" opacity=".8"/><rect y="24" width="60" height="4" fill="#B76E79" opacity=".6"/></pattern>
+    <filter id="s2928sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#3B2A22" flood-opacity=".28"/></filter>
+  </defs>
+      <rect width="800" height="1000" fill="url(#s2928bg)"/><rect width="800" height="1000" fill="url(#s2928glow)"/>
+      <g transform="translate(70 40)" filter="url(#s2928sh)">
+        <path d="M60 110 Q280 90 520 110 L560 120 C575 400 590 640 600 900 C540 930 470 905 400 925 C330 945 250 915 180 932 C120 945 70 920 30 905 C40 640 50 380 60 110Z" fill="url(#s2928m)"/>
+        <path d="M60 110 Q280 90 520 110 L560 120 C575 400 590 640 600 900 C540 930 470 905 400 925 C330 945 250 915 180 932 C120 945 70 920 30 905 C40 640 50 380 60 110Z" fill="url(#s2928f)"/>
+        <path d="M30 905 C70 920 120 945 180 932 C250 915 330 945 400 925 C470 905 540 930 600 900 L602 840 C540 868 470 845 400 865 C330 885 250 855 180 872 C120 885 70 860 33 845Z" fill="url(#s2928b)"/>
+        <path d="M330 100 C430 90 560 110 640 140 C660 360 650 600 690 860 C640 880 590 860 540 880 C520 640 470 380 330 100Z" fill="url(#s2928pd)"/>
+        <path d="M330 100 C430 90 560 110 640 140 C660 360 650 600 690 860 C640 880 590 860 540 880 C520 640 470 380 330 100Z" fill="url(#s2928f)" opacity=".8"/>
+        <path d="M640 140 C660 360 650 600 690 860 L660 866 C625 610 632 370 612 132Z" fill="url(#s2928b)"/>
+        <path d="M40 96 Q330 70 660 128" stroke="#A8834A" stroke-width="6" fill="none" stroke-linecap="round"/>
+      </g><g opacity=".55"><text x="24" y="976" font-family="Jost, sans-serif" font-size="13" letter-spacing="3" fill="#5C463B">ASMÉ · SAMPLE ARTWORK</text></g></svg>

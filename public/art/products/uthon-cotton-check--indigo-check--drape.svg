@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice"><defs>
+    <linearGradient id="s2x2wbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FAF6EF"/><stop offset="1" stop-color="#E9DFD0"/></linearGradient>
+    <radialGradient id="s2x2wglow" cx=".5" cy=".25" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <pattern id="s2x2wm" width="40" height="40" patternUnits="userSpaceOnUse">
+        <rect width="40" height="40" fill="#2E3B55"/>
+        <rect y="18" width="40" height="4" fill="#F4EDE1" opacity=".55"/>
+        <rect x="18" width="4" height="40" fill="#F4EDE1" opacity=".55"/>
+        <rect x="8" width="0.8" height="40" fill="#F4EDE1" opacity=".35"/></pattern>
+    <pattern id="s2x2wmz" width="128" height="128" patternUnits="userSpaceOnUse">
+        <rect width="128" height="128" fill="#2E3B55"/>
+        <rect y="57.6" width="128" height="12.8" fill="#F4EDE1" opacity=".55"/>
+        <rect x="57.6" width="12.8" height="128" fill="#F4EDE1" opacity=".55"/>
+        <rect x="25.6" width="2.5600000000000005" height="128" fill="#F4EDE1" opacity=".35"/></pattern>
+    <pattern id="s2x2wpd" width="28" height="28" patternUnits="userSpaceOnUse">
+        <rect width="28" height="28" fill="#465066"/>
+        <rect y="12.6" width="28" height="2.8000000000000003" fill="#F4EDE1" opacity=".55"/>
+        <rect x="12.6" width="2.8000000000000003" height="28" fill="#F4EDE1" opacity=".55"/>
+        <rect x="5.6000000000000005" width="0.5599999999999999" height="28" fill="#F4EDE1" opacity=".35"/></pattern>
+    <pattern id="s2x2wb" width="60" height="60" patternUnits="userSpaceOnUse">
+    <rect width="60" height="60" fill="#232c40"/>
+    <rect y="4.8" width="60" height="3" fill="#e8e1d6"/><rect y="52.2" width="60" height="3" fill="#e8e1d6"/>
+    <path d="M0 45 L7.5 16.8 L15 45 L22.5 16.8 L30 45 L37.5 16.8 L45 45 L52.5 16.8 L60 45 Z" fill="#e8e1d6"/></pattern>
+    <pattern id="s2x2wbz" width="220" height="220" patternUnits="userSpaceOnUse">
+    <rect width="220" height="220" fill="#232c40"/>
+    <rect y="17.6" width="220" height="11" fill="#e8e1d6"/><rect y="191.4" width="220" height="11" fill="#e8e1d6"/>
+    <path d="M0 165 L27.5 61.60000000000001 L55 165 L82.5 61.60000000000001 L110 165 L137.5 61.60000000000001 L165 165 L192.5 61.60000000000001 L220 165 Z" fill="#e8e1d6"/></pattern>
+    <linearGradient id="s2x2wf" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#fff" stop-opacity="0.16"/><stop offset="9.090909090909092%" stop-color="#000" stop-opacity="0.22"/><stop offset="18.181818181818183%" stop-color="#fff" stop-opacity="0.16"/><stop offset="27.27272727272727%" stop-color="#000" stop-opacity="0.22"/><stop offset="36.36363636363637%" stop-color="#fff" stop-opacity="0.16"/><stop offset="45.45454545454545%" stop-color="#000" stop-opacity="0.22"/><stop offset="54.54545454545454%" stop-color="#fff" stop-opacity="0.16"/><stop offset="63.63636363636363%" stop-color="#000" stop-opacity="0.22"/><stop offset="72.72727272727273%" stop-color="#fff" stop-opacity="0.16"/><stop offset="81.81818181818183%" stop-color="#000" stop-opacity="0.22"/><stop offset="90.9090909090909%" stop-color="#fff" stop-opacity="0.16"/><stop offset="100%" stop-color="#000" stop-opacity="0.22"/></linearGradient>
+    <linearGradient id="s2x2wfv" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fff" stop-opacity="0.16"/><stop offset="14.285714285714285%" stop-color="#000" stop-opacity="0.22"/><stop offset="28.57142857142857%" stop-color="#fff" stop-opacity="0.16"/><stop offset="42.857142857142854%" stop-color="#000" stop-opacity="0.22"/><stop offset="57.14285714285714%" stop-color="#fff" stop-opacity="0.16"/><stop offset="71.42857142857143%" stop-color="#000" stop-opacity="0.22"/><stop offset="85.71428571428571%" stop-color="#fff" stop-opacity="0.16"/><stop offset="100%" stop-color="#000" stop-opacity="0.22"/></linearGradient>
+    <pattern id="s2x2wps" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="#4c566a"/><rect width="60" height="10" fill="#F4EDE1" opacity=".8"/><rect y="24" width="60" height="4" fill="#F4EDE1" opacity=".6"/></pattern>
+    <filter id="s2x2wsh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#3B2A22" flood-opacity=".28"/></filter>
+  </defs>
+      <rect width="800" height="1000" fill="url(#s2x2wbg)"/><rect width="800" height="1000" fill="url(#s2x2wglow)"/>
+      <g transform="translate(70 40)" filter="url(#s2x2wsh)">
+        <path d="M60 110 Q280 90 520 110 L560 120 C575 400 590 640 600 900 C540 930 470 905 400 925 C330 945 250 915 180 932 C120 945 70 920 30 905 C40 640 50 380 60 110Z" fill="url(#s2x2wm)"/>
+        <path d="M60 110 Q280 90 520 110 L560 120 C575 400 590 640 600 900 C540 930 470 905 400 925 C330 945 250 915 180 932 C120 945 70 920 30 905 C40 640 50 380 60 110Z" fill="url(#s2x2wf)"/>
+        <path d="M30 905 C70 920 120 945 180 932 C250 915 330 945 400 925 C470 905 540 930 600 900 L602 840 C540 868 470 845 400 865 C330 885 250 855 180 872 C120 885 70 860 33 845Z" fill="url(#s2x2wb)"/>
+        <path d="M330 100 C430 90 560 110 640 140 C660 360 650 600 690 860 C640 880 590 860 540 880 C520 640 470 380 330 100Z" fill="url(#s2x2wpd)"/>
+        <path d="M330 100 C430 90 560 110 640 140 C660 360 650 600 690 860 C640 880 590 860 540 880 C520 640 470 380 330 100Z" fill="url(#s2x2wf)" opacity=".8"/>
+        <path d="M640 140 C660 360 650 600 690 860 L660 866 C625 610 632 370 612 132Z" fill="url(#s2x2wb)"/>
+        <path d="M40 96 Q330 70 660 128" stroke="#A8834A" stroke-width="6" fill="none" stroke-linecap="round"/>
+      </g><g opacity=".55"><text x="24" y="976" font-family="Jost, sans-serif" font-size="13" letter-spacing="3" fill="#5C463B">ASMÉ · SAMPLE ARTWORK</text></g></svg>

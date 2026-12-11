@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000"><defs>
+    <linearGradient id="s2f2ebg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FAF6EF"/><stop offset="1" stop-color="#E9DFD0"/></linearGradient>
+    <radialGradient id="s2f2eglow" cx=".5" cy=".25" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <pattern id="s2f2em" width="10" height="10" patternUnits="userSpaceOnUse">
+        <rect width="40" height="40" fill="#CDB8D9"/>
+        <rect width="10" height="0.5" fill="#dfd1e6" opacity=".5"/></pattern>
+    <pattern id="s2f2emz" width="32" height="32" patternUnits="userSpaceOnUse">
+        <rect width="128" height="128" fill="#CDB8D9"/>
+        <rect width="32" height="1.6" fill="#dfd1e6" opacity=".5"/></pattern>
+    <pattern id="s2f2epd" width="28" height="28" patternUnits="userSpaceOnUse">
+        <rect width="28" height="28" fill="#cdb6cc"/>
+        <g fill="#C9A66B"><path d="M14 6.16 L17.36 14 L14 21.84 L10.64 14Z"/>
+        <circle cx="0" cy="0" r="1.68"/><circle cx="28" cy="0" r="1.68"/><circle cx="0" cy="28" r="1.68"/><circle cx="28" cy="28" r="1.68"/></g>
+        <circle cx="14" cy="14" r="1.4000000000000001" fill="#cdb6cc"/></pattern>
+    <pattern id="s2f2eb" width="60" height="60" patternUnits="userSpaceOnUse">
+    <rect width="60" height="60" fill="#b49360"/>
+    <rect y="4.8" width="60" height="3" fill="#bf9e66"/><rect y="52.2" width="60" height="3" fill="#bf9e66"/>
+    <g fill="#bf9e66"><circle cx="30" cy="30" r="9.6"/><ellipse cx="30" cy="16.8" rx="4.2" ry="7.199999999999999" transform="rotate(0 30 30)"/><ellipse cx="30" cy="16.8" rx="4.2" ry="7.199999999999999" transform="rotate(72 30 30)"/><ellipse cx="30" cy="16.8" rx="4.2" ry="7.199999999999999" transform="rotate(144 30 30)"/><ellipse cx="30" cy="16.8" rx="4.2" ry="7.199999999999999" transform="rotate(216 30 30)"/><ellipse cx="30" cy="16.8" rx="4.2" ry="7.199999999999999" transform="rotate(288 30 30)"/></g></pattern>
+    <pattern id="s2f2ebz" width="220" height="220" patternUnits="userSpaceOnUse">
+    <rect width="220" height="220" fill="#b49360"/>
+    <rect y="17.6" width="220" height="11" fill="#bf9e66"/><rect y="191.4" width="220" height="11" fill="#bf9e66"/>
+    <g fill="#bf9e66"><circle cx="110" cy="110" r="35.2"/><ellipse cx="110" cy="61.6" rx="15.400000000000002" ry="26.4" transform="rotate(0 110 110)"/><ellipse cx="110" cy="61.6" rx="15.400000000000002" ry="26.4" transform="rotate(72 110 110)"/><ellipse cx="110" cy="61.6" rx="15.400000000000002" ry="26.4" transform="rotate(144 110 110)"/><ellipse cx="110" cy="61.6" rx="15.400000000000002" ry="26.4" transform="rotate(216 110 110)"/><ellipse cx="110" cy="61.6" rx="15.400000000000002" ry="26.4" transform="rotate(288 110 110)"/></g></pattern>
+    <linearGradient id="s2f2ef" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#fff" stop-opacity="0.16"/><stop offset="9.090909090909092%" stop-color="#000" stop-opacity="0.22"/><stop offset="18.181818181818183%" stop-color="#fff" stop-opacity="0.16"/><stop offset="27.27272727272727%" stop-color="#000" stop-opacity="0.22"/><stop offset="36.36363636363637%" stop-color="#fff" stop-opacity="0.16"/><stop offset="45.45454545454545%" stop-color="#000" stop-opacity="0.22"/><stop offset="54.54545454545454%" stop-color="#fff" stop-opacity="0.16"/><stop offset="63.63636363636363%" stop-color="#000" stop-opacity="0.22"/><stop offset="72.72727272727273%" stop-color="#fff" stop-opacity="0.16"/><stop offset="81.81818181818183%" stop-color="#000" stop-opacity="0.22"/><stop offset="90.9090909090909%" stop-color="#fff" stop-opacity="0.16"/><stop offset="100%" stop-color="#000" stop-opacity="0.22"/></linearGradient>
+    <linearGradient id="s2f2efv" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fff" stop-opacity="0.16"/><stop offset="14.285714285714285%" stop-color="#000" stop-opacity="0.22"/><stop offset="28.57142857142857%" stop-color="#fff" stop-opacity="0.16"/><stop offset="42.857142857142854%" stop-color="#000" stop-opacity="0.22"/><stop offset="57.14285714285714%" stop-color="#fff" stop-opacity="0.16"/><stop offset="71.42857142857143%" stop-color="#000" stop-opacity="0.22"/><stop offset="85.71428571428571%" stop-color="#fff" stop-opacity="0.16"/><stop offset="100%" stop-color="#000" stop-opacity="0.22"/></linearGradient>
+    <pattern id="s2f2eps" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="#ccb5c9"/><rect width="60" height="10" fill="#C9A66B" opacity=".8"/><rect y="24" width="60" height="4" fill="#C9A66B" opacity=".6"/></pattern>
+    <filter id="s2f2esh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#3B2A22" flood-opacity=".28"/></filter>
+  </defs>
+      <rect width="800" height="1000" fill="url(#s2f2epd)"/>
+      <rect width="800" height="1000" fill="url(#s2f2eps)" opacity="0.35"/>
+      <rect y="0" width="800" height="120" fill="url(#s2f2eb)"/><rect y="880" width="800" height="120" fill="url(#s2f2eb)"/>
+      <rect x="60" y="160" width="6" height="680" fill="#C9A66B" opacity=".5"/><rect x="180" y="160" width="6" height="680" fill="#C9A66B" opacity=".5"/><rect x="300" y="160" width="6" height="680" fill="#C9A66B" opacity=".5"/><rect x="420" y="160" width="6" height="680" fill="#C9A66B" opacity=".5"/><rect x="540" y="160" width="6" height="680" fill="#C9A66B" opacity=".5"/><rect x="660" y="160" width="6" height="680" fill="#C9A66B" opacity=".5"/>
+      <rect width="800" height="1000" fill="url(#s2f2ef)" opacity=".6"/><g opacity=".55"><text x="24" y="976" font-family="Jost, sans-serif" font-size="13" letter-spacing="3" fill="#5C463B">ASMÉ · SAMPLE ARTWORK</text></g></svg>

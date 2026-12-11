@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000"><defs>
+    <linearGradient id="s76bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FAF6EF"/><stop offset="1" stop-color="#E9DFD0"/></linearGradient>
+    <radialGradient id="s76glow" cx=".5" cy=".25" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <pattern id="s76m" width="40" height="40" patternUnits="userSpaceOnUse">
+        <rect width="40" height="40" fill="#E8C4C0"/>
+        <g fill="#B76E79"><path d="M20 8.8 L24.8 20 L20 31.200000000000003 L15.2 20Z"/>
+        <circle cx="0" cy="0" r="2.4"/><circle cx="40" cy="0" r="2.4"/><circle cx="0" cy="40" r="2.4"/><circle cx="40" cy="40" r="2.4"/></g>
+        <circle cx="20" cy="20" r="2" fill="#E8C4C0"/></pattern>
+    <pattern id="s76mz" width="128" height="128" patternUnits="userSpaceOnUse">
+        <rect width="128" height="128" fill="#E8C4C0"/>
+        <g fill="#B76E79"><path d="M64 28.16 L79.36 64 L64 99.84 L48.64 64Z"/>
+        <circle cx="0" cy="0" r="7.68"/><circle cx="128" cy="0" r="7.68"/><circle cx="0" cy="128" r="7.68"/><circle cx="128" cy="128" r="7.68"/></g>
+        <circle cx="64" cy="64" r="6.4" fill="#E8C4C0"/></pattern>
+    <pattern id="s76pd" width="28" height="28" patternUnits="userSpaceOnUse">
+        <rect width="28" height="28" fill="#e2bab7"/>
+        <g fill="#B76E79"><path d="M14 6.16 L17.36 14 L14 21.84 L10.64 14Z"/>
+        <circle cx="0" cy="0" r="1.68"/><circle cx="28" cy="0" r="1.68"/><circle cx="0" cy="28" r="1.68"/><circle cx="28" cy="28" r="1.68"/></g>
+        <circle cx="14" cy="14" r="1.4000000000000001" fill="#e2bab7"/></pattern>
+    <pattern id="s76b" width="60" height="60" patternUnits="userSpaceOnUse">
+    <rect width="60" height="60" fill="#a4646c"/>
+    <rect y="4.8" width="60" height="3" fill="#ae6973"/><rect y="52.2" width="60" height="3" fill="#ae6973"/>
+    <g fill="#ae6973"><circle cx="15" cy="30" r="4.2"/><circle cx="45" cy="30" r="4.2"/><path d="M30 21 L34.8 30 L30 39 L25.2 30Z"/></g></pattern>
+    <pattern id="s76bz" width="220" height="220" patternUnits="userSpaceOnUse">
+    <rect width="220" height="220" fill="#a4646c"/>
+    <rect y="17.6" width="220" height="11" fill="#ae6973"/><rect y="191.4" width="220" height="11" fill="#ae6973"/>
+    <g fill="#ae6973"><circle cx="55" cy="110" r="15.400000000000002"/><circle cx="165" cy="110" r="15.400000000000002"/><path d="M110 77 L127.6 110 L110 143 L92.39999999999999 110Z"/></g></pattern>
+    <linearGradient id="s76f" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#fff" stop-opacity="0.16"/><stop offset="9.090909090909092%" stop-color="#000" stop-opacity="0.22"/><stop offset="18.181818181818183%" stop-color="#fff" stop-opacity="0.16"/><stop offset="27.27272727272727%" stop-color="#000" stop-opacity="0.22"/><stop offset="36.36363636363637%" stop-color="#fff" stop-opacity="0.16"/><stop offset="45.45454545454545%" stop-color="#000" stop-opacity="0.22"/><stop offset="54.54545454545454%" stop-color="#fff" stop-opacity="0.16"/><stop offset="63.63636363636363%" stop-color="#000" stop-opacity="0.22"/><stop offset="72.72727272727273%" stop-color="#fff" stop-opacity="0.16"/><stop offset="81.81818181818183%" stop-color="#000" stop-opacity="0.22"/><stop offset="90.9090909090909%" stop-color="#fff" stop-opacity="0.16"/><stop offset="100%" stop-color="#000" stop-opacity="0.22"/></linearGradient>
+    <linearGradient id="s76fv" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fff" stop-opacity="0.16"/><stop offset="14.285714285714285%" stop-color="#000" stop-opacity="0.22"/><stop offset="28.57142857142857%" stop-color="#fff" stop-opacity="0.16"/><stop offset="42.857142857142854%" stop-color="#000" stop-opacity="0.22"/><stop offset="57.14285714285714%" stop-color="#fff" stop-opacity="0.16"/><stop offset="71.42857142857143%" stop-color="#000" stop-opacity="0.22"/><stop offset="85.71428571428571%" stop-color="#fff" stop-opacity="0.16"/><stop offset="100%" stop-color="#000" stop-opacity="0.22"/></linearGradient>
+    <pattern id="s76ps" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="#e1b7b5"/><rect width="60" height="10" fill="#B76E79" opacity=".8"/><rect y="24" width="60" height="4" fill="#B76E79" opacity=".6"/></pattern>
+    <filter id="s76sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#3B2A22" flood-opacity=".28"/></filter>
+  </defs>
+      <rect width="800" height="1000" fill="url(#s76pd)"/>
+      <rect width="800" height="1000" fill="url(#s76ps)" opacity="0.35"/>
+      <rect y="0" width="800" height="120" fill="url(#s76b)"/><rect y="880" width="800" height="120" fill="url(#s76b)"/>
+      <rect x="60" y="160" width="6" height="680" fill="#B76E79" opacity=".5"/><rect x="180" y="160" width="6" height="680" fill="#B76E79" opacity=".5"/><rect x="300" y="160" width="6" height="680" fill="#B76E79" opacity=".5"/><rect x="420" y="160" width="6" height="680" fill="#B76E79" opacity=".5"/><rect x="540" y="160" width="6" height="680" fill="#B76E79" opacity=".5"/><rect x="660" y="160" width="6" height="680" fill="#B76E79" opacity=".5"/>
+      <rect width="800" height="1000" fill="url(#s76f)" opacity=".6"/><g opacity=".55"><text x="24" y="976" font-family="Jost, sans-serif" font-size="13" letter-spacing="3" fill="#5C463B">ASMÉ · SAMPLE ARTWORK</text></g></svg>

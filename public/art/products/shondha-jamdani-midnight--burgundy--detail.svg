@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000"><defs>
+    <linearGradient id="sgfbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FAF6EF"/><stop offset="1" stop-color="#E9DFD0"/></linearGradient>
+    <radialGradient id="sgfglow" cx=".5" cy=".25" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <pattern id="sgfm" width="40" height="40" patternUnits="userSpaceOnUse">
+        <rect width="40" height="40" fill="#5B1A2B"/>
+        <path d="M0 20 Q10 0 20 20 T40 20 M0 20 Q10 40 20 20 T40 20" fill="none" stroke="#E3CFA4" stroke-width="1.2" opacity=".85"/>
+        <circle cx="20" cy="20" r="2.8000000000000003" fill="#E3CFA4"/></pattern>
+    <pattern id="sgfmz" width="128" height="128" patternUnits="userSpaceOnUse">
+        <rect width="128" height="128" fill="#5B1A2B"/>
+        <path d="M0 64 Q32 0 64 64 T128 64 M0 64 Q32 128 64 64 T128 64" fill="none" stroke="#E3CFA4" stroke-width="3.84" opacity=".85"/>
+        <circle cx="64" cy="64" r="8.96" fill="#E3CFA4"/></pattern>
+    <pattern id="sgfpd" width="28" height="28" patternUnits="userSpaceOnUse">
+        <rect width="28" height="28" fill="#6b303a"/>
+        <path d="M0 14 Q7 0 14 14 T28 14 M0 14 Q7 28 14 14 T28 14" fill="none" stroke="#E3CFA4" stroke-width="0.84" opacity=".85"/>
+        <circle cx="14" cy="14" r="1.9600000000000002" fill="#E3CFA4"/></pattern>
+    <pattern id="sgfb" width="60" height="60" patternUnits="userSpaceOnUse">
+    <rect width="60" height="60" fill="#441420"/>
+    <rect y="4.8" width="60" height="3" fill="#d8c59c"/><rect y="52.2" width="60" height="3" fill="#d8c59c"/>
+    <g fill="#d8c59c"><circle cx="15" cy="30" r="4.2"/><circle cx="45" cy="30" r="4.2"/><path d="M30 21 L34.8 30 L30 39 L25.2 30Z"/></g></pattern>
+    <pattern id="sgfbz" width="220" height="220" patternUnits="userSpaceOnUse">
+    <rect width="220" height="220" fill="#441420"/>
+    <rect y="17.6" width="220" height="11" fill="#d8c59c"/><rect y="191.4" width="220" height="11" fill="#d8c59c"/>
+    <g fill="#d8c59c"><circle cx="55" cy="110" r="15.400000000000002"/><circle cx="165" cy="110" r="15.400000000000002"/><path d="M110 77 L127.6 110 L110 143 L92.39999999999999 110Z"/></g></pattern>
+    <linearGradient id="sgff" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#fff" stop-opacity="0.16"/><stop offset="9.090909090909092%" stop-color="#000" stop-opacity="0.22"/><stop offset="18.181818181818183%" stop-color="#fff" stop-opacity="0.16"/><stop offset="27.27272727272727%" stop-color="#000" stop-opacity="0.22"/><stop offset="36.36363636363637%" stop-color="#fff" stop-opacity="0.16"/><stop offset="45.45454545454545%" stop-color="#000" stop-opacity="0.22"/><stop offset="54.54545454545454%" stop-color="#fff" stop-opacity="0.16"/><stop offset="63.63636363636363%" stop-color="#000" stop-opacity="0.22"/><stop offset="72.72727272727273%" stop-color="#fff" stop-opacity="0.16"/><stop offset="81.81818181818183%" stop-color="#000" stop-opacity="0.22"/><stop offset="90.9090909090909%" stop-color="#fff" stop-opacity="0.16"/><stop offset="100%" stop-color="#000" stop-opacity="0.22"/></linearGradient>
+    <linearGradient id="sgffv" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fff" stop-opacity="0.16"/><stop offset="14.285714285714285%" stop-color="#000" stop-opacity="0.22"/><stop offset="28.57142857142857%" stop-color="#fff" stop-opacity="0.16"/><stop offset="42.857142857142854%" stop-color="#000" stop-opacity="0.22"/><stop offset="57.14285714285714%" stop-color="#fff" stop-opacity="0.16"/><stop offset="71.42857142857143%" stop-color="#000" stop-opacity="0.22"/><stop offset="85.71428571428571%" stop-color="#fff" stop-opacity="0.16"/><stop offset="100%" stop-color="#000" stop-opacity="0.22"/></linearGradient>
+    <pattern id="sgfps" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="#6f353d"/><rect width="60" height="10" fill="#E3CFA4" opacity=".8"/><rect y="24" width="60" height="4" fill="#E3CFA4" opacity=".6"/></pattern>
+    <filter id="sgfsh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#3B2A22" flood-opacity=".28"/></filter>
+  </defs>
+    <rect width="800" height="1000" fill="url(#sgfmz)"/>
+    <rect width="800" height="1000" fill="url(#sgffv)" opacity=".35"/>
+    <rect width="800" height="1000" fill="url(#sgfglow)"/><g opacity=".55"><text x="24" y="976" font-family="Jost, sans-serif" font-size="13" letter-spacing="3" fill="#5C463B">ASMÉ · SAMPLE ARTWORK</text></g></svg>

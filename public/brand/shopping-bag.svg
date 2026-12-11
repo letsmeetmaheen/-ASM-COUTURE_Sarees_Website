@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" role="img" aria-label="ASMÉ COUTURE shopping bag">
+  <defs><linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#4A1221"/><stop offset=".55" stop-color="#5B1A2B"/><stop offset="1" stop-color="#3E0F1C"/></linearGradient>
+  <pattern id="j" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 6 L19 14 L14 22 L9 14Z" fill="none" stroke="#C9A66B" stroke-width=".6" opacity=".35"/></pattern></defs>
+  <rect width="600" height="720" fill="#F4EDE1"/>
+  <path d="M215 170 C215 90 385 90 385 170" fill="none" stroke="#C9A66B" stroke-width="7" stroke-linecap="round"/>
+  <path d="M120 170 H480 L500 650 H100 Z" fill="url(#b)"/><path d="M120 170 H480 L500 650 H100 Z" fill="url(#j)"/>
+  <path d="M100 590 H500 L500 650 H100Z" fill="#C9A66B" opacity=".9"/><path d="M100 598 H500" stroke="#3E0F1C" stroke-width="1"/>
+  <g transform="translate(300 360)" text-anchor="middle"><g fill="none" stroke="#C9A66B" stroke-width="1.4"><path d="M0 -92 L28 -60 L0 -28 L-28 -60Z"/><path d="M0 -80 L17 -60 L0 -40 L-17 -60Z"/></g>
+  <text y="20" font-family="Cormorant Garamond, Georgia, serif" font-size="56" letter-spacing="16" fill="#FAF6EF">ASMÉ</text>
+  <text y="52" font-family="Jost, sans-serif" font-size="13" letter-spacing="10" fill="#E3CFA4">COUTURE</text>
+  <text y="110" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="20" fill="#E3CFA4">The Art of Elegance.</text></g>
+</svg>

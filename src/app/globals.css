@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --header-h: 76px; }
+html { scroll-behavior: smooth; -webkit-tap-highlight-color: transparent; }
+body { @apply bg-ivory text-espresso font-sans antialiased; font-feature-settings: "kern", "liga"; }
+::selection { background: #5B1A2B; color: #FAF6EF; }
+h1, h2, h3, .font-display { @apply font-serif; font-weight: 400; letter-spacing: -0.01em; }
+
+@layer components {
+  .eyebrow { @apply font-sans text-[11px] uppercase tracking-couture text-gold-deep; }
+  .btn { @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 text-[12px] uppercase tracking-[0.22em] transition-all duration-500 ease-silk disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold; }
+  .btn-primary { @apply btn bg-burgundy text-ivory hover:bg-burgundy-deep; }
+  .btn-gold { @apply btn bg-gold text-espresso hover:bg-gold-light; }
+  .btn-outline { @apply btn border border-burgundy text-burgundy hover:bg-burgundy hover:text-ivory; }
+  .btn-ghost-light { @apply btn border border-ivory/60 text-ivory hover:bg-ivory hover:text-burgundy; }
+  .input { @apply w-full border border-beige-dark bg-white/70 px-4 py-3 text-[15px] text-espresso placeholder:text-espresso-soft/50 outline-none transition focus:border-gold focus:bg-white focus:ring-1 focus:ring-gold/40; }
+  .label { @apply mb-1.5 block text-[11px] uppercase tracking-[0.18em] text-espresso-soft; }
+  .field-error { @apply mt-1 text-[13px] text-burgundy-soft; }
+  .link-u { @apply relative after:absolute after:-bottom-0.5 after:left-0 after:h-px after:w-full after:origin-right after:scale-x-0 after:bg-current after:transition-transform after:duration-500 hover:after:origin-left hover:after:scale-x-100; }
+  .container-x { @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12; }
+  .card { @apply border border-beige bg-white/60; }
+  .badge { @apply inline-block px-2.5 py-1 text-[10px] uppercase tracking-[0.18em]; }
+  .prose-asme p { @apply mb-5 text-[17px] leading-[1.85] text-espresso-soft; }
+  .prose-asme h2 { @apply mb-4 mt-10 font-serif text-3xl text-burgundy; }
+}
+
+.grain::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .06; mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+.gold-rule { height: 1px; background: linear-gradient(90deg, transparent, #C9A66B, transparent); }
+.no-scrollbar::-webkit-scrollbar { display: none; } .no-scrollbar { scrollbar-width: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+@media print {
+  header, footer, .no-print { display: none !important; }
+  body { background: #fff; }
+}

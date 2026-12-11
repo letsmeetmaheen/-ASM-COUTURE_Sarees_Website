@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C98B63"/>
+      <stop offset=".55" stop-color="#A96F50"/>
+      <stop offset="1" stop-color="#81503A"/>
+    </linearGradient>
+    <linearGradient id="saree" x1="0" y1="0" x2=".85" y2="1">
+      <stop offset="0" stop-color="#A72B4B"/>
+      <stop offset=".48" stop-color="#74162F"/>
+      <stop offset="1" stop-color="#40101D"/>
+    </linearGradient>
+    <linearGradient id="blouse" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#BCA15D"/>
+      <stop offset=".5" stop-color="#D8C184"/>
+      <stop offset="1" stop-color="#8D702C"/>
+    </linearGradient>
+    <linearGradient id="pallu" x1=".2" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#C7A663"/>
+      <stop offset=".45" stop-color="#F0D99A"/>
+      <stop offset="1" stop-color="#A47D36"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#F7DDAA" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#F7DDAA" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="motif" width="72" height="72" patternUnits="userSpaceOnUse">
+      <rect width="72" height="72" fill="none"/>
+      <g fill="none" stroke="#DCC58A" stroke-width="2" opacity=".8">
+        <path d="M36 8C51 20 51 40 36 58C21 40 21 20 36 8Z"/>
+        <circle cx="36" cy="34" r="7"/>
+      </g>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-20%" width="160%" height="150%">
+      <feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#240713" flood-opacity=".48"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="420" cy="430" rx="340" ry="420" fill="url(#halo)"/>
+  <g filter="url(#shadow)">
+    <!-- hair -->
+    <path d="M330 114C330 45 392 10 455 28C520 46 555 112 541 196C530 264 548 315 575 359C505 338 473 306 459 246C445 190 413 144 330 114Z" fill="#241116"/>
+    <path d="M505 106C548 97 579 65 585 24C617 61 627 126 604 171C578 222 537 245 510 217Z" fill="#241116"/>
+
+    <!-- neck and face -->
+    <path d="M365 276C358 328 350 362 326 394C359 434 477 435 507 390C483 354 476 317 482 268Z" fill="url(#skin)"/>
+    <path d="M341 118C367 55 462 45 506 112C536 158 527 242 481 291C453 321 399 317 362 280C331 249 318 174 341 118Z" fill="url(#skin)"/>
+
+    <!-- hairline -->
+    <path d="M333 159C347 87 414 51 480 82C507 95 523 120 529 147C490 118 447 105 395 126C375 134 354 150 333 159Z" fill="#241116"/>
+    <path d="M387 126C354 156 344 205 349 250C320 212 317 162 336 122Z" fill="#241116"/>
+
+    <!-- features -->
+    <path d="M366 188C379 180 397 180 410 189" fill="none" stroke="#352027" stroke-width="6" stroke-linecap="round"/>
+    <path d="M456 189C469 181 487 183 498 192" fill="none" stroke="#352027" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="391" cy="201" rx="5" ry="4" fill="#241116"/>
+    <ellipse cx="477" cy="203" rx="5" ry="4" fill="#241116"/>
+    <path d="M432 200C425 222 422 239 435 244" fill="none" stroke="#875640" stroke-width="4" stroke-linecap="round"/>
+    <path d="M405 262C426 276 451 275 471 258C451 290 421 292 405 262Z" fill="#7B2638"/>
+    <path d="M413 264C429 271 445 270 462 261" fill="none" stroke="#D79A91" stroke-width="2"/>
+
+    <!-- bindi and earrings -->
+    <circle cx="432" cy="177" r="7" fill="#A41838"/>
+    <circle cx="432" cy="177" r="3" fill="#E9C86D"/>
+    <path d="M338 225C316 237 314 278 345 294" fill="none" stroke="#D8C184" stroke-width="5"/>
+    <circle cx="344" cy="295" r="12" fill="none" stroke="#D8C184" stroke-width="5"/>
+    <path d="M520 224C543 239 542 279 512 295" fill="none" stroke="#D8C184" stroke-width="5"/>
+    <circle cx="513" cy="296" r="12" fill="none" stroke="#D8C184" stroke-width="5"/>
+
+    <!-- blouse and arms -->
+    <path d="M321 381C360 350 406 347 430 358C455 347 493 352 519 383L568 486L477 536L354 526L276 484Z" fill="url(#blouse)" stroke="#E2CF96" stroke-width="3"/>
+    <path d="M306 423C267 494 238 594 222 706C212 781 213 862 237 958L337 958C320 853 326 764 351 672C372 594 390 512 373 409Z" fill="url(#skin)"/>
+    <path d="M522 418C566 491 598 596 618 710C629 785 628 859 606 958L500 958C514 848 502 758 474 666C448 580 437 491 438 402Z" fill="url(#skin)"/>
+
+    <!-- jewelry -->
+    <path d="M354 385C382 427 466 427 501 382" fill="none" stroke="#E4CB82" stroke-width="10"/>
+    <path d="M354 385C383 446 464 448 501 382" fill="none" stroke="#A58A43" stroke-width="3"/>
+    <circle cx="427" cy="424" r="16" fill="#D7B96D" stroke="#FBEDB4" stroke-width="4"/>
+
+    <!-- saree body -->
+    <path d="M264 480C324 460 464 454 548 500C603 700 634 835 650 1000H164C180 815 205 613 264 480Z" fill="url(#saree)"/>
+    <path d="M264 480C324 460 464 454 548 500C603 700 634 835 650 1000H164C180 815 205 613 264 480Z" fill="url(#motif)" opacity=".52"/>
+
+    <!-- pleats -->
+    <path d="M278 555C327 662 340 822 323 1000H164C181 804 211 640 264 480Z" fill="#611329" opacity=".72"/>
+    <path d="M318 515C355 638 363 817 354 1000H270C292 827 292 653 264 480Z" fill="#8F2140" opacity=".78"/>
+    <path d="M354 500C395 638 401 820 389 1000H318C336 816 328 645 306 500Z" fill="#B03A57" opacity=".46"/>
+
+    <!-- pallu -->
+    <path d="M493 389C535 410 574 446 601 500C566 615 532 704 495 780C454 728 407 678 357 632C390 560 433 477 493 389Z" fill="url(#pallu)" stroke="#F3DEA1" stroke-width="3"/>
+    <path d="M493 389C535 410 574 446 601 500C566 615 532 704 495 780C454 728 407 678 357 632C390 560 433 477 493 389Z" fill="url(#motif)" opacity=".38"/>
+    <path d="M350 630C394 690 447 746 489 804L454 852C401 780 337 730 284 669Z" fill="#8A1B38"/>
+    <path d="M350 630C394 690 447 746 489 804L454 852C401 780 337 730 284 669Z" fill="url(#motif)" opacity=".5"/>
+
+    <!-- decorative border -->
+    <path d="M164 930C292 912 524 914 650 930V1000H164Z" fill="#D5B869"/>
+    <path d="M164 950C292 932 524 934 650 950" fill="none" stroke="#5C1428" stroke-width="16"/>
+    <g fill="#5C1428">
+      <circle cx="210" cy="966" r="8"/><circle cx="270" cy="954" r="8"/><circle cx="330" cy="966" r="8"/>
+      <circle cx="390" cy="954" r="8"/><circle cx="450" cy="966" r="8"/><circle cx="510" cy="954" r="8"/><circle cx="570" cy="966" r="8"/>
+    </g>
+  </g>
+</svg>
